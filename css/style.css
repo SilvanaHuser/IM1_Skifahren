@@ -2,39 +2,58 @@
     font-family: "Anton";
     src: url("../fonts/Anton-Regular.woff2");
 }
+@font-face {
+    font-family: "Antic Didone";
+    src: url("../fonts/AnticDidone-Regular.woff2");
+}
 
 :root {
     --global-max-width: 1200px;
     --color-primary: #2C4859;
-    --color-light: #FFFAEF;
-    --color-contrast: #A85353
-}
-
-h1 {
-    font-family: "Anton", sans-serif;
-    font-size: 48px;
-    color: var(--color-primary);
-}
-
-h2 {
-    font-family: "Anton", sans-serif;
-    font-size: 36px;
-    color: var(--color-primary);
-}
-
-h3 {
-    font-size: 30px;
-    color: #555555;
-}
-
-
-body {
-    background-color: #FFFAEF;
+    --color-primary-text-1: #2C4859;
+    --color-primary-text-2: #FFFAEF;
+    --color-primary-contrast: #A85353;
+    --color-hintergrund-1: #FFFAEF;
+    --color-text-1: #FFFAEF;
+    --color-text-2: #000000;
 }
 
 * {
     margin: 0;
     padding: 0;
+}
+
+h1 {
+    font-family: "Anton", sans-serif;
+    font-size: 80px;
+    color: var(--color-primary);
+    align-items: center;
+}
+
+h2 {
+    font-family: "Anton", sans-serif;
+    font-size: 60px;
+    color: var(--color-primary);
+}
+
+h3 {
+    font-family: "Anton", sans-serif;
+    font-size: 50px;
+    color: var(--color-text-1);
+}
+
+p {
+    font-family: "Antic Didone", sans-serif;
+    font-size: 20px;
+    color: var(--color-text-2);
+}
+body {
+    background-color: var(--color-hintergrund-1);
+}
+
+.mainwrapper {
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
 
@@ -58,14 +77,15 @@ header {
 }
 
 .hauptnav a {
-    font-family: Anton;
-    color: var(--color-light);
+    font-family: "Anton";
+    color: var(--color-primary-text-2);
     font-size: 25px;
     text-decoration: none;
 }
 
 .hauptnav a:hover {
-    color: var(--color-contrast);
+    color: var(--color-primary-contrast);
+    font-family: Anton;
 }
 
 
@@ -88,10 +108,70 @@ ul {
     margin-top: 4rem;
     text-align: center;
     padding: 0 4rem;
+    max-width: 1200px;
 }
 
 .intro p {
-    padding: 2rem 4rem;
+    margin: 0 auto;
+    padding: 4rem 2rem;
     text-align: center;
+    font-size: 40px;
 }
 
+
+
+.card-wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 100px;
+}
+
+.boexli {
+    background-color: var(--color-primary-text-1);
+    border-radius: 15px;
+    text-align: center;
+    img {
+        padding: 40px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    h3, p {
+        padding: 0 40px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+.card-wrapper p {
+    font-size: 35px;
+    color: var(--color-text-1);
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: var(--color-primary);
+    padding: 20px 0;
+
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        max-width: var(--global-max-width);
+        margin: 0 auto;
+
+        p {
+            color: var(--color-primary-text-2)
+        }
+        button {
+            background-color: var(--color-primary-contrast);
+            color: var(--color-primary-text-2);
+            width: 180px;
+            height: 70px;
+            font-family: Anton;
+            font-size: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+        }
+    }
+}
