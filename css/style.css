@@ -29,6 +29,14 @@
     --font-size-p: 27px;
 }
 
+body.dark-mode {
+    --color-primary: #1C2F3A;
+    --color-primary-contrast: #A85353;
+    --color-primary-hell: #FFFAEF;
+    --color-primary-text: #FFFAEF;
+    --color-hintergrund: #2C4859;
+}
+
 /* Reset */
 * {
     margin: 0;
@@ -72,8 +80,9 @@ p {
 /* ==========================================================
    3. LAYOUT & CONTAINER
    ========================================================== */
-
-/*header*/
+/*
+-----------------------------HEADER--------------------------
+    */
 header {
     background-color: var(--color-primary);
 }
@@ -110,8 +119,13 @@ header {
     background-position: center;
 }
 
+/* ----------------------------------------------------------
+    HOME
+ ------------------------------------------------------------*/
 
-/*main*/
+/*
+-----------------------------MAIN--------------------------
+    */
 .intro-wrapper {
     max-width: 1000px;
     margin: 0 auto;
@@ -134,7 +148,9 @@ header {
 }
 
 
-/* Die Disziplinen */
+/*
+------------------------DIE DISZIPLINEN------------------------
+    */
 .disziplinen-wrapper {
     width: 100%;
     text-align: center;
@@ -161,7 +177,7 @@ header {
     padding: 1.5rem;
     border-radius: 10px;
     text-align: center;
-    color: var(--color-primary-text);
+    color: var(--color-primary);
     min-width: 0;
 }
 .disziplinen-boexli h3 {
@@ -175,14 +191,16 @@ header {
 }
 
 
-/* Facts & Figures */
+/*
+--------------------------FACTS & FIGURES---------------------
+    */
 .funfact-wrapper {
     width: 100%;
     text-align: center;
     padding: 50px 20px 60px;
 }
 .funfact-title {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     margin-bottom: 40px;
 }
 
@@ -207,6 +225,11 @@ header {
 .funfact-boexli h3 {
     margin-bottom: 1rem;
 }
+
+/* ----------------------------------------------------------
+    ÜBER MICH
+ ------------------------------------------------------------*/
+
 
 /* ==========================================================
    4. FOOTER
