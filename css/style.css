@@ -1,3 +1,8 @@
+/* ==========================================================
+   1. GRUNDEINSTELLUNGEN
+   ========================================================== */
+
+/* Schriftarten */
 @font-face {
     font-family: "Anton";
     src: url("../fonts/Anton-Regular.woff2");
@@ -7,94 +12,96 @@
     src: url("../fonts/AnticDidone-Regular.woff2");
 }
 
+/* Variabeln */
 :root {
-    --global-max-width: 1200px;
+    --global-max-width: 1400px;
     --color-primary: #2C4859;
-    --color-primary-text-1: #2C4859;
-    --color-primary-text-2: #FFFAEF;
     --color-primary-contrast: #A85353;
-    --color-hintergrund-1: #FFFAEF;
-    --color-text-1: #FFFAEF;
-    --color-text-2: #000000;
+    --color-primary-hell: #FFFAEF;
+    --color-primary-text: #2C4859;
+    --color-hintergrund: #FFFAEF;
+    --font-size-h1: 55px;
+    --font-size-h2: 50px;
+    --font-size-h3: 45px;
+    --font-size-h4: 40px;
+    --font-size-h5: 35px;
+    --font-size-h6: 30px;
+    --font-size-p: 27px;
 }
 
+/* Reset */
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-h1 {
-    font-family: "Anton", sans-serif;
-    font-size: 80px;
-    color: var(--color-primary);
-    align-items: center;
+html {
+    scroll-behavior: smooth;
 }
 
-h2 {
-    font-family: "Anton", sans-serif;
-    font-size: 60px;
-    color: var(--color-primary);
-}
+/* ==========================================================
+   2. ALLGEMEINE ELEMENTE
+   ========================================================== */
 
-h3 {
-    font-family: "Anton", sans-serif;
-    font-size: 50px;
-    color: var(--color-text-1);
-}
+/* Überschriften */
 
+h1, h2, h3, h4, h5, h6 {
+    font-family: Anton, sans-serif;
+    line-height: 1.2;
+}
+h1 { font-size: 55px; }
+h2 { font-size: 50px; }
+h3 { font-size: 45px; }
+h4 { font-size: 40px; }
+h5 { font-size: 35px; }
+h6 { font-size: 30px; }
 p {
-    font-family: "Antic Didone", sans-serif;
-    font-size: 20px;
-    color: var(--color-text-2);
+    font-family: Antic Didone, sans-serif;
+    line-height: 1.5;
+    font-size: 27px;
 }
+
 body {
-    background-color: var(--color-hintergrund-1);
-}
-
-.mainwrapper {
-    max-width: 1000px;
-    margin: 0 auto;
+    background-color: var(--color-hintergrund);
 }
 
 
+/* ==========================================================
+   03. LAYOUT & CONTAINER
+   ========================================================== */
+
+/*header*/
 header {
     background-color: var(--color-primary);
 }
-
 .logo {
     width: 15rem;
 }
-
 .hauptnav {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
     padding: 20px;
     max-width: var(--global-max-width);
     margin: 0 auto;
 }
-
 .hauptnav a {
-    font-family: "Anton";
-    color: var(--color-primary-text-2);
-    font-size: 25px;
+    font-family: Anton;
+    color: var(--color-primary-hell);
     text-decoration: none;
+    font-size: var(--font-size-h6);
 }
-
 .hauptnav a:hover {
     color: var(--color-primary-contrast);
-    font-family: Anton;
 }
-
-
-ul {
+.hauptnav ul {
     list-style-type: none;
     display: flex;
     flex-direction: row;
     justify-content: flex-end;
-    gap: 40px;
+    gap: 30px;
 }
 
 
@@ -115,10 +122,12 @@ ul {
     margin: 0 auto;
     padding: 4rem 2rem;
     text-align: center;
-    font-size: 40px;
 }
 
-
+.mainwrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+}
 
 .card-wrapper {
     width: 100%;
@@ -126,6 +135,11 @@ ul {
     grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
     margin-bottom: 100px;
+}
+
+.card-wrapper p {
+    color: var(--color-text-1);
+    margin-bottom: 20px;
 }
 
 .boexli {
@@ -142,12 +156,6 @@ ul {
         width: 100%;
         box-sizing: border-box;
     }
-}
-
-.card-wrapper p {
-    font-size: 35px;
-    color: var(--color-text-1);
-    margin-bottom: 20px;
 }
 
 footer {
