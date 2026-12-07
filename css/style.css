@@ -238,7 +238,21 @@ header {
     max-width: var(--global-max-width);
     margin: 0 auto;
     padding: 60px 20px;
-    color: var(--color-primary);
+    color: var(--color-primary-text);
+}
+
+.vorstellung {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: var(--global-max-width);
+    margin: 0 auto;
+    padding: 40px 20px;
+    color: var(--color-primary-text);
+    }
+
+.vorstellung img {
+    border-radius: 15px;
 }
 
 
