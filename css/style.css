@@ -20,13 +20,13 @@
     --color-primary-hell: #FFFAEF;
     --color-primary-text: #2C4859;
     --color-hintergrund: #FFFAEF;
-    --font-size-h1: 55px;
-    --font-size-h2: 50px;
-    --font-size-h3: 45px;
-    --font-size-h4: 40px;
-    --font-size-h5: 35px;
-    --font-size-h6: 30px;
-    --font-size-p: 27px;
+    --font-size-h1: 3.5rem;
+    --font-size-h2: 3.125rem;
+    --font-size-h3: 2.875rem;
+    --font-size-h4: 2.5rem;
+    --font-size-h5: 2.25rem;
+    --font-size-h6: 1.875rem;
+    --font-size-p: 1.5rem;
 }
 
 body.dark-mode {
@@ -63,16 +63,16 @@ h1, h2, h3, h4, h5, h6 {
     line-height: 1.2;
     hyphens: auto;
 }
-h1 { font-size: 55px; }
-h2 { font-size: 50px; }
-h3 { font-size: 45px; }
-h4 { font-size: 40px; }
-h5 { font-size: 35px; }
-h6 { font-size: 30px; }
+h1 { font-size: 3.5rem; }
+h2 { font-size: 3.125rem; }
+h3 { font-size: 2.875rem; }
+h4 { font-size: 2.5rem; }
+h5 { font-size: 2.25rem; }
+h6 { font-size: 1.875rem; }
 p {
     font-family: "Antic Didone", sans-serif;
     line-height: 1.5;
-    font-size: 27px;
+    font-size: 1.5rem;
     hyphens: auto;
 }
 
@@ -247,7 +247,7 @@ header {
     gap: 40px;
     max-width: var(--global-max-width);
     margin: 0 auto;
-    padding: 40px 20px;
+    padding: 40px 70px;
     color: var(--color-primary-text);
     }
 
