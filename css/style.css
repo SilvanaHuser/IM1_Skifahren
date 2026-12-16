@@ -42,6 +42,8 @@ body.dark-mode {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    text-decoration: none;
+    border: none;
 }
 
 html {
@@ -244,10 +246,10 @@ header {
 .vorstellung {
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 100px;
     max-width: var(--global-max-width);
     margin: 0 auto;
-    padding: 40px 70px;
+    padding: 40px 100px;
     color: var(--color-primary-text);
     }
 
@@ -255,7 +257,26 @@ header {
     border-radius: 15px;
 }
 
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 100px;
+}
 
+.button {
+    background-color: var(--color-primary-contrast);
+    color: var(--color-primary-hell);
+    border-radius: 12px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: var(--font-size-h6);
+    font-family: anton, sans-serif;
+}
+.button:hover {
+    background-color: var(--color-primary);
+}
 
 /* ==========================================================
    4. FOOTER
