@@ -231,10 +231,6 @@ header {
     ÜBER MICH
  ------------------------------------------------------------*/
 
-/*
------------------------------MAIN--------------------------
-    */
-
 .about-me {
     text-align: center;
     max-width: var(--global-max-width);
@@ -275,6 +271,89 @@ header {
     font-family: anton, sans-serif;
 }
 .button:hover {
+    background-color: var(--color-primary);
+}
+
+
+/* ----------------------------------------------------------
+    KONTAKTFORMULAR
+ ------------------------------------------------------------*/
+
+.kontaktbereich h1 {
+    text-align: center;
+    color: var(--color-primary-text);
+    margin: 2.5rem;
+}
+
+.kontaktformular {
+    max-width: 55rem;
+    margin: 0 auto;
+}
+
+.formular-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem 1rem;
+}
+
+.formular-feld {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.formular-feld label {
+    color: var(--color-primary-text);
+    font-size: var(--font-size-h4);
+    font-family: Anton, sans-serif;
+}
+
+.formular-feld input,
+.formular-feld textarea {
+    background-color: var(--color-primary-text);
+    color: var(--color-hintergrund);
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-size: var(--font-size-p);
+    font-family: "Antic Didone", sans-serif;
+}
+
+.formular-feld input::placeholder,
+.formular-feld textarea::placeholder {
+    color: var(--color-hintergrund);
+    opacity: 50%;
+}
+
+.formular-feld input:focus,
+.formular-feld textarea:focus {
+    outline: none;
+    border: 0.2rem solid var(--color-primary-contrast);
+}
+
+.nachricht {
+    grid-column: 1 / -1;
+}
+
+.formular-feld textarea {
+    height: 13rem;
+    resize: vertical;
+}
+
+.kontaktformular button {
+    display: block;
+    margin: 1.7rem auto 0;
+    background-color: var(--color-primary-contrast);
+    color: var(--color-primary-hell);
+    border-radius: 0.5rem;
+    padding: 0.8rem 1.3rem;
+    font-size: var(--font-size-h6);
+    font-family: Anton, sans-serif;
+    cursor: pointer;
+    margin-bottom: 5rem;
+}
+
+.kontaktformular button:hover {
     background-color: var(--color-primary);
 }
 
