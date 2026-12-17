@@ -357,6 +357,66 @@ header {
     background-color: var(--color-primary);
 }
 
+/* ----------------------------------------------------------
+    IMPRESSUM
+ ------------------------------------------------------------*/
+
+.impressum {
+    max-width: var(--global-max-width);
+    margin: 0 auto;
+    padding: 3rem 3rem 4rem;
+}
+
+.impressum > h1 {
+    text-align: center;
+    color: var(--color-primary-text);
+    margin-bottom: 3rem;
+}
+
+.impressum-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 2rem;
+    row-gap: 2rem;
+}
+
+.impressum-bereich h2 {
+    color: var(--color-primary-text);
+    font-size: var(--font-size-h5);
+    text-align: center;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--color-primary-contrast);
+}
+
+.impressum-bereich p {
+    color: var(--color-primary-text);
+    font-family: "Antic Didone", sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
+.haftung {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--color-primary-contrast);
+    padding-top: 2rem;
+    margin-top: 0.5rem;
+}
+
+.haftung h2 {
+    color: var(--color-primary-text);
+    font-size: var(--font-size-h5);
+    margin-bottom: 0.7rem;
+}
+
+.haftung p {
+    color: var(--color-primary-text);
+    font-family: "Antic Didone", sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+}
+
 /* ==========================================================
    4. FOOTER
    ========================================================== */
