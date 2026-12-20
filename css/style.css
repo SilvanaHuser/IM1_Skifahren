@@ -476,3 +476,30 @@ header {
 .switch input:checked + .slider::before {
     transform: translateX(21px);
 }
+
+/* ==========================================================
+   4. MOBILE
+   ========================================================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+    .disziplinen-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .funfact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Smartphone */
+@media (max-width: 600px) {
+    .disziplinen-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .funfact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
