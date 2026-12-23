@@ -397,7 +397,7 @@ header {
 .impressum-bereich h2 {
     color: var(--color-primary-text);
     font-size: var(--font-size-h5);
-    text-align: center;
+    text-align: left;
     margin-bottom: 0.8rem;
     padding-bottom: 0.5rem;
     border-bottom: 1px solid var(--color-primary-contrast);
@@ -495,7 +495,7 @@ header {
    4. MOBILE
    ========================================================== */
 
-/* Tablet */
+/* HOMEPAGE */
 @media (max-width: 900px) {
     .disziplinen-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -506,7 +506,6 @@ header {
     }
 }
 
-/* Smartphone */
 @media (max-width: 600px) {
     .disziplinen-grid {
         grid-template-columns: 1fr;
@@ -517,6 +516,8 @@ header {
     }
 }
 
+
+/* ÜBER MICH*/
 @media (max-width: 900px) {
     .vorstellung {
         flex-direction: column;
@@ -527,5 +528,49 @@ header {
 
     .vorstellung img {
         max-width: 100%;
+    }
+}
+
+
+/* KONTAKTFORMULAR*/
+@media (max-width: 900px) {
+    .kontaktbereich {
+        padding: 0 2rem;
+    }
+
+    .formular-grid {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+
+    .nachricht {
+        grid-column: auto;
+    }
+
+    .kontaktbereich h1 {
+        margin: 2rem 0;
+    }
+}
+
+
+/* IMPRESSUM */
+@media (max-width: 900px) {
+    .impressum {
+        padding: 2.5rem 2rem 3rem;
+    }
+
+    .impressum-grid {
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+    }
+
+    .haftung {
+        grid-column: auto;
+        padding-top: 1.5rem;
+        margin-top: 0;
+    }
+
+    .impressum > h1 {
+        margin-bottom: 2rem;
     }
 }
