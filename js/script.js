@@ -1,15 +1,42 @@
-const modeSwitch = document.getElementById("mode-switch");
+/* ==========================================================
+   DARKMODE
+   ========================================================== */
 
-modeSwitch.addEventListener("change", function() {
+const modeSwitch = document.querySelector("#mode-switch");
 
-    if (modeSwitch.checked) {
-        document.body.classList.add("dark-mode");
-    } else {
-        document.body.classList.remove("dark-mode");
+// Gespeicherten Modus auslesen
+const gespeicherterModus = localStorage.getItem("darkmode");
+
+// Darkmode beim Laden der Seite wiederherstellen
+if (gespeicherterModus === "aktiv") {
+    document.body.classList.add("dark-mode");
+
+    if (modeSwitch) {
+        modeSwitch.checked = true;
     }
+}
 
-});
+// Darkmode beim Umschalten speichern
+if (modeSwitch) {
 
+    modeSwitch.addEventListener("change", function () {
+
+        if (modeSwitch.checked) {
+            document.body.classList.add("dark-mode");
+            localStorage.setItem("darkmode", "aktiv");
+
+        } else {
+            document.body.classList.remove("dark-mode");
+            localStorage.setItem("darkmode", "inaktiv");
+        }
+
+    });
+}
+
+
+/* ==========================================================
+   HAMBURGER MENÜ
+   ========================================================== */
 
 const hamburger = document.querySelector(".hamburger");
 const navigation = document.querySelector(".hauptnav ul");
