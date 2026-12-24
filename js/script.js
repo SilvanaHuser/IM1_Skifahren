@@ -10,34 +10,22 @@ modeSwitch.addEventListener("change", function() {
 
 });
 
-const hauptnav = document.querySelector(".hauptnav");
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelectorAll(".nav-links a");
 
-menuToggle.addEventListener("click", function () {
-    const menuIsOpen = hauptnav.classList.toggle("menu-open");
+const hamburger = document.querySelector(".hamburger");
+const navigation = document.querySelector(".hauptnav ul");
 
-    menuToggle.setAttribute("aria-expanded", menuIsOpen);
-    menuToggle.setAttribute(
+hamburger.addEventListener("click", function () {
+
+    hamburger.classList.toggle("aktiv");
+    navigation.classList.toggle("aktiv");
+
+    const menuIstOffen = hamburger.classList.contains("aktiv");
+
+    hamburger.setAttribute("aria-expanded", menuIstOffen);
+
+    hamburger.setAttribute(
         "aria-label",
-        menuIsOpen ? "Menü schliessen" : "Menü öffnen"
+        menuIstOffen ? "Menü schliessen" : "Menü öffnen"
     );
-});
 
-// Menü schliessen, wenn ein Link angeklickt wird
-navLinks.forEach(function (link) {
-    link.addEventListener("click", function () {
-        hauptnav.classList.remove("menu-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Menü öffnen");
-    });
-});
-
-// Menü mit Escape schliessen
-document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape") {
-        hauptnav.classList.remove("menu-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Menü öffnen");
-    }
 });
