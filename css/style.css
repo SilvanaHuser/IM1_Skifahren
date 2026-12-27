@@ -120,7 +120,8 @@ header {
 }
 
 .logo {
-    width: 15rem;
+    width: clamp(8rem, 15vw, 15rem);
+    height: auto;
 }
 
 .hauptnav {

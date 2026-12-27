@@ -1,7 +1,7 @@
 # IM1_Skifahren
 Projektaufgabe IM1 FHGR
 
-hkulkhbl
+kh
 
 # Überschrift 1
 ## Überschrift 2
