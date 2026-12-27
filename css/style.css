@@ -1,6 +1,6 @@
 
 /* ==========================================================
-   1. GRUNDEINSTELLUNGEN
+   GRUNDEINSTELLUNGEN
    ========================================================== */
 
 /* Schriftarten */
@@ -49,7 +49,6 @@ body.dark-mode {
 
 
 /* Reset */
-
 * {
     margin: 0;
     padding: 0;
@@ -68,7 +67,7 @@ body {
 
 
 /* ==========================================================
-   2. ALLGEMEINE ELEMENTE
+   ALLGEMEINE ELEMENTE
    ========================================================== */
 
 /* Überschriften */
@@ -112,7 +111,7 @@ p {
 
 
 /* ==========================================================
-   3. HEADER & NAVIGATION
+   HEADER & NAVIGATION
    ========================================================== */
 
 header {
@@ -183,7 +182,7 @@ header {
 
 
 /* ==========================================================
-   4. HOMEPAGE
+   HOMEPAGE
    ========================================================== */
 
 /* Intro */
@@ -292,7 +291,7 @@ header {
 
 
 /* ==========================================================
-   5. ÜBER MICH
+   ÜBER MICH
    ========================================================== */
 
 .about-me {
@@ -304,6 +303,10 @@ header {
     color: var(--color-primary-text);
 }
 
+.about-me h1 {
+    padding-bottom: 1rem;
+    border-bottom: 1.5px solid var(--color-primary-contrast);
+}
 .vorstellung {
     display: flex;
     align-items: flex-start;
@@ -360,7 +363,7 @@ header {
 
 
 /* ==========================================================
-   6. KONTAKTFORMULAR
+   KONTAKTFORMULAR
    ========================================================== */
 
 .kontaktbereich {
@@ -371,6 +374,8 @@ header {
     text-align: center;
     color: var(--color-primary-text);
     margin: 2.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1.5px solid var(--color-primary-contrast);
 }
 
 .kontaktformular {
@@ -448,7 +453,7 @@ header {
 
 
 /* ==========================================================
-   7. IMPRESSUM
+   IMPRESSUM
    ========================================================== */
 
 .impressum {
@@ -462,6 +467,8 @@ header {
     text-align: center;
     color: var(--color-primary-text);
     margin-bottom: 3rem;
+    padding-bottom: 1rem;
+    border-bottom: 1.5px solid var(--color-primary-contrast);
 }
 
 .impressum-grid {
@@ -489,7 +496,6 @@ header {
 
 .haftung {
     grid-column: 1 / -1;
-    border-top: 1px solid var(--color-primary-contrast);
     padding-top: 2rem;
     margin-top: 0.5rem;
 }
@@ -497,7 +503,9 @@ header {
 .haftung h2 {
     color: var(--color-primary-text);
     font-size: var(--font-size-h5);
-    margin-bottom: 0.7rem;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--color-primary-contrast);
 }
 
 .haftung p {
@@ -510,7 +518,7 @@ header {
 
 
 /* ==========================================================
-   8. FOOTER
+   FOOTER
    ========================================================== */
 
 .footer {
@@ -574,11 +582,8 @@ header {
 
 
 /* ==========================================================
-   9. RESPONSIVE DESIGN
+   RESPONSIVE DESIGN
    ========================================================== */
-
-
-/* TABLET UND MOBILE */
 
 @media (max-width: 900px) {
 
@@ -646,6 +651,14 @@ header {
     .disziplinen-grid,
     .funfact-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (max-width: 600px) {
+
+        .disziplinen-grid,
+        .funfact-grid {
+            grid-template-columns: 1fr;
+        }
     }
 
 
@@ -726,18 +739,6 @@ header {
 }
 
 
-/* KLEINE BILDSCHIRME */
-
-@media (max-width: 600px) {
-
-    .disziplinen-grid,
-    .funfact-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-
-/* SEHR KLEINE BILDSCHIRME */
 
 @media (max-width: 400px) {
 

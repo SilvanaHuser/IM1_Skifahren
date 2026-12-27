@@ -20,14 +20,13 @@ meine Webseite langsam Form annahm.
 Besonders Mühe hatte ich bei der Codierung des Hamburgermenüs und 
 beim Dark-Mode-Switch. Da habe ich mir kurzzeitig wirklich die 
 Zähne ausgebissen, aber auch das hat zum GLück irgendwann 
-funktioniert. Besonders spannend fand ich den ganzen Aufbau und 
-das Design einer Webseite zu gestalten. 
-
+funktioniert. Besonders spannend fand ich aber den ganzen Aufbau 
+und das Design einer Webseite zu gestalten. 
 
 Schlussenldich kann ich sagen, dass ich grundsätzlich zufrieden 
 mit meiner Webseite bin. Sie sieht natürlich nicht besonders 
 professionell aus, aber die Anforderungen des Moduls konnte ich 
-erfüllen. 
+erfüllen und ich hatte tatsächlich Spass daran.
 
 
 # Überschrift 1
