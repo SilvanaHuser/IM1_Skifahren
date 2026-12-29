@@ -537,6 +537,11 @@ header {
     gap: 0.75rem;
 }
 
+.dark-label {
+    font-family: Anton, sans-serif;
+    font-size: var(--font-size-h6) ;
+    }
+
 .switch {
     position: relative;
     display: inline-block;
@@ -580,9 +585,30 @@ header {
     transform: translateX(1.3125rem);
 }
 
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
 
 /* ==========================================================
    RESPONSIVE DESIGN
+   ========================================================== */
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+   ========================================================== */
+
+
+/* ==========================================================
+   TABLET UND MOBILE – BIS 900px
    ========================================================== */
 
 @media (max-width: 900px) {
@@ -651,14 +677,6 @@ header {
     .disziplinen-grid,
     .funfact-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    @media (max-width: 600px) {
-
-        .disziplinen-grid,
-        .funfact-grid {
-            grid-template-columns: 1fr;
-        }
     }
 
 
@@ -736,15 +754,40 @@ header {
     .hamburger.aktiv span:nth-child(3) {
         transform: translateY(-0.875rem) rotate(-45deg);
     }
+
 }
 
 
+/* ==========================================================
+   SMARTPHONES – BIS 600px
+   ========================================================== */
+
+@media (max-width: 600px) {
+
+    /* Homepage: einspaltiges Layout */
+
+    .disziplinen-grid,
+    .funfact-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================================
+   SMARTPHONES – BIS 400px
+   ========================================================== */
 
 @media (max-width: 400px) {
+
+    /* Logo */
 
     .logo {
         width: 12rem;
     }
+
+
+    /* Hamburger-Menü */
 
     .hamburger {
         width: 2.8125rem;
@@ -767,3 +810,4 @@ header {
         font-size: 2rem;
     }
 }
+

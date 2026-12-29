@@ -2,8 +2,7 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="description" content="Skifahren - mehr als nur ein Sport">
     <link rel="stylesheet" href="css/style.css">
@@ -12,29 +11,24 @@
 <body>
     <header>
         <nav class="hauptnav">
-            <a href="/" class="logo">
-                <img class="logo" src="img/Logo-Skifahren.png" alt="Logo Skifahren">
+            <a href="/" class="logo-link">
+                <img class="logo" src="/img/Logo-Skifahren.png" alt="Skifahren – Startseite">
             </a>
-            <ul>
-                <li>
-                    <a href="uebermich.html">Über mich</a>
-                </li>
-                <li>
-                    <a href="kontakt.html">Kontakt</a>
-                </li>
-                <li>
-                    <a href="impressum.html">Impressum</a>
-                </li>
+
+            <ul id="navigation">
+                <li><a href="uebermich.html">Über mich</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="impressum.html">Impressum</a></li>
             </ul>
-            <button class="hamburger"
+
+            <button type="button"
+                    class="hamburger"
                     aria-label="Menü öffnen"
                     aria-expanded="false"
                     aria-controls="navigation">
-
                 <span></span>
                 <span></span>
                 <span></span>
-
             </button>
         </nav>
         <div class="headerbild">
@@ -45,13 +39,13 @@
         <div class="intro-wrapper">
             <section class="intro">
                  <h1>
-                  Skifahren - mehr als nur ein Sport
+                     Skifahren – mehr als nur ein Sport
                  </h1>
                  <p>
-                  Es ist das Gefühl von Freiheit, mit hoher
-                  Geschwindigkeit die verschneiten Berge hinuntersausen.
-                  Der eiskalte Wind weht ins Gesicht,
-                  während die Skier elegant über den Schnee gleiten.
+                      Es ist das Gefühl von Freiheit, mit hoher
+                      Geschwindigkeit die verschneiten Berge hinuntersausen.
+                      Der eiskalte Wind weht ins Gesicht,
+                      während die Skier elegant über den Schnee gleiten.
                 </p>
              </section>
         </div>
@@ -63,24 +57,24 @@
             </article>
             <section class="disziplinen-grid">
                 <article class="disziplinen-boexli">
-                    <img src="/img/icons/slalom.png" alt="Icon Slalom">
+                    <img src="/img/icons/slalom.png" alt="Slalom">
                     <h3>Slalom</h3>
                     <p>Technische Disziplin mit schnellen Richtungsänderungen, bei der Präzision, Körpergefühl und perfekte Skikontrolle entscheidend sind.</p>
                 </article>
                 <article class="disziplinen-boexli">
-                    <img src="/img/icons/riesenslalom.png" alt="Icon Riesenslalom">
+                    <img src="/img/icons/riesenslalom.png" alt="Riesenslalom">
                     <h3>Riesenslalom</h3>
-                    <p>Technisch Disziplin mit weiten, dynamischen Schwüngen, bei der Präzision, Körpergefühl und eine richtige Linie entscheidend sind. </p>
+                    <p>Technische Disziplin mit weiten, dynamischen Schwüngen, bei der Präzision, Körpergefühl und eine richtige Linie entscheidend sind. </p>
                 </article>
                 <article class="disziplinen-boexli">
-                    <img src="/img/icons/superg.png" alt="Icon Super-G">
+                    <img src="/img/icons/superg.png" alt="Super-G">
                     <h3>Super-G</h3>
-                    <p>Speed Disziplin mit weiten Schwüngen, bei der hohe Geschwindigkeiten, Mut, Präzision und die perfekte Linienwahl entscheidend sind.</p>
+                    <p>Speed-Disziplin mit weiten Schwüngen, bei der hohe Geschwindigkeiten, Mut, Präzision und die perfekte Linienwahl entscheidend sind.</p>
                 </article>
                 <article class="disziplinen-boexli">
-                    <img src="/img/icons/abfahrt.png" alt="Icon Abfahrt">
+                    <img src="/img/icons/abfahrt.png" alt="Abfahrt">
                     <h3>Abfahrt</h3>
-                    <p>Speed Disziplin mit langen Schwüngen, bei der Höchstgeschwindigkeit, Mut, Ausdauer und Präzision entscheidend sind.</p>
+                    <p>Speed-Disziplin mit langen Schwüngen, bei der Höchstgeschwindigkeit, Mut, Ausdauer und Präzision entscheidend sind.</p>
                 </article>
             </section>
         </div>
@@ -154,15 +148,14 @@
             </p>
         </div>
         <div class="footer-mode-switch">
-            <span>
-                <h6>
+            <span class="dark-label">
                     Dark
-                </h6>
             </span>
-                <label class="switch">
-                    <input type="checkbox" id="mode-switch">
-                    <span class="slider"></span>
-                </label>
+            <label class="switch">
+                <input type="checkbox" id="mode-switch">
+                <span class="slider"></span>
+                <span class="visually-hidden">Dark Mode aktivieren</span>
+            </label>
         </div>
     </footer>
     <script src="/js/script.js"></script>

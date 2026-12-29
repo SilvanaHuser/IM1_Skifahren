@@ -34,6 +34,7 @@ if (modeSwitch) {
 }
 
 
+
 /* ==========================================================
    HAMBURGER MENÜ
    ========================================================== */
@@ -41,18 +42,22 @@ if (modeSwitch) {
 const hamburger = document.querySelector(".hamburger");
 const navigation = document.querySelector(".hauptnav ul");
 
-hamburger.addEventListener("click", function () {
+if (hamburger && navigation) {
 
-    hamburger.classList.toggle("aktiv");
-    navigation.classList.toggle("aktiv");
+    hamburger.addEventListener("click", function () {
 
-    const menuIstOffen = hamburger.classList.contains("aktiv");
+        hamburger.classList.toggle("aktiv");
+        navigation.classList.toggle("aktiv");
 
-    hamburger.setAttribute("aria-expanded", menuIstOffen);
+        const menuIstOffen = hamburger.classList.contains("aktiv");
 
-    hamburger.setAttribute(
-        "aria-label",
-        menuIstOffen ? "Menü schliessen" : "Menü öffnen"
-    );
+        hamburger.setAttribute("aria-expanded", menuIstOffen);
 
-});
+        hamburger.setAttribute(
+            "aria-label",
+            menuIstOffen ? "Menü schliessen" : "Menü öffnen"
+        );
+
+    });
+
+}
