@@ -11,9 +11,10 @@
 <body>
     <header>
         <nav class="hauptnav">
-            <a href="/" class="logo-link">
-                <img class="logo" src="/img/Logo-Skifahren.png" alt="Skifahren – Startseite">
+            <a href="/" class="logo-link" aria-label="Zur Startseite">
+                <img class="logo" src="/img/Logo-Skifahren.png" alt="">
             </a>
+
             <ul id="navigation">
                 <li><a href="uebermich.html">Über mich</a></li>
                 <li><a href="kontakt.html">Kontakt</a></li>
@@ -30,58 +31,58 @@
             </button>
         </nav>
     </header>
-<main>
-    <section class="kontaktbereich">
-        <h1>Kontaktformular</h1>
-        <form class="kontaktformular">
-            <div class="formular-grid">
-                <div class="formular-feld">
-                    <label for="vorname">Vorname</label>
-                    <input type="text" id="vorname"
-                           name="vorname" placeholder="Max" required>
+    <main>
+        <section class="kontaktbereich">
+            <h1>Kontaktformular</h1>
+            <form class="kontaktformular">
+                <div class="formular-grid">
+                    <div class="formular-feld">
+                        <label for="vorname">Vorname</label>
+                        <input type="text" id="vorname"
+                               name="vorname" placeholder="Max" required>
+                    </div>
+                    <div class="formular-feld">
+                        <label for="nachname">Nachname</label>
+                        <input type="text" id="nachname"
+                               name="nachname" placeholder="Mustermann" required>
+                    </div>
+                    <div class="formular-feld">
+                        <label for="telefon">Telefonnummer</label>
+                        <input type="tel" id="telefon"
+                               name="telefon" placeholder="+41 79 999 99 99" required>
+                    </div>
+                    <div class="formular-feld">
+                        <label for="email">E-Mail</label>
+                        <input type="email" id="email"
+                               name="email" placeholder="max.mustermann@gmx.ch" required>
+                    </div>
+                    <div class="formular-feld nachricht">
+                        <label for="nachricht">Deine Nachricht an mich</label>
+                        <textarea id="nachricht" name="nachricht"
+                                  placeholder="Tipp hier etwas ein"
+                                  required></textarea>
+                    </div>
                 </div>
-                <div class="formular-feld">
-                    <label for="nachname">Nachname</label>
-                    <input type="text" id="nachname"
-                           name="nachname" placeholder="Mustermann" required>
-                </div>
-                <div class="formular-feld">
-                    <label for="telefon">Telefonnummer</label>
-                    <input type="tel" id="telefon"
-                           name="telefon" placeholder="+41 79 999 99 99" required>
-                </div>
-                <div class="formular-feld">
-                    <label for="email">E-Mail</label>
-                    <input type="email" id="email"
-                           name="email" placeholder="max.mustermann@gmx.ch" required>
-                </div>
-                <div class="formular-feld nachricht">
-                    <label for="nachricht">Deine Nachricht an mich</label>
-                    <textarea id="nachricht" name="nachricht"
-                              placeholder="Tipp hier etwas ein"
-                              required></textarea>
-                </div>
+                <button type="submit">Absenden</button>
+            </form>
+        </section>
+    </main>
+        <footer class="footer">
+            <div>
+                <p>
+                    ©2027 | Silvana Huser
+                </p>
             </div>
-            <button type="submit">Absenden</button>
-        </form>
-    </section>
-</main>
-    <footer class="footer">
-        <div>
-            <p>
-                ©2027 | Silvana Huser
-            </p>
-        </div>
-        <div class="footer-mode-switch">
-                <span class="dark-label">
-                        Dark
-                </span>
-            <label class="switch">
-                <input type="checkbox" id="mode-switch">
-                <span class="slider"></span>
-                <span class="visually-hidden">Dark Mode aktivieren</span>
-            </label>
-        </div>
-    </footer>
+            <div class="footer-mode-switch">
+                <label class="dark-label" for="mode-switch">
+                    Dark Mode
+                </label>
+                <label class="switch">
+                    <input type="checkbox" id="mode-switch">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </footer>
 <script src="/js/script.js"></script>
 </body>
+</html>

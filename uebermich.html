@@ -11,14 +11,16 @@
 <body>
     <header>
         <nav class="hauptnav">
-            <a href="/" class="logo-link">
-                <img class="logo" src="/img/Logo-Skifahren.png" alt="Skifahren – Startseite">
+            <a href="/" class="logo-link" aria-label="Zur Startseite">
+                <img class="logo" src="/img/Logo-Skifahren.png" alt="">
             </a>
+
             <ul id="navigation">
                 <li><a href="uebermich.html">Über mich</a></li>
                 <li><a href="kontakt.html">Kontakt</a></li>
                 <li><a href="impressum.html">Impressum</a></li>
             </ul>
+
             <button type="button"
                     class="hamburger"
                     aria-label="Menü öffnen"
@@ -67,13 +69,12 @@
             </p>
         </div>
         <div class="footer-mode-switch">
-                <span class="dark-label">
-                        Dark
-                </span>
+            <label class="dark-label" for="mode-switch">
+                Dark Mode
+            </label>
             <label class="switch">
                 <input type="checkbox" id="mode-switch">
                 <span class="slider"></span>
-                <span class="visually-hidden">Dark Mode aktivieren</span>
             </label>
         </div>
     </footer>

@@ -1,7 +1,7 @@
 # IM1_Skifahren
 Projektaufgabe IM1 FHGR
 
-Zu Beginn hatte ich tatsächlich etwas Mühe, ein passendes Thema zu
+Zu Beginn hatte ich etwas Mühe, ein passendes Thema zu
 finden, welches sich auch gut umsetzen liess. Erst hatte ich zu 
 wenige Ideen, dann wieder zu viele, welche aber nicht umsetzbar 
 waren. Schlussendlich habe ich mich für das Thema Skifahren 

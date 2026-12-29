@@ -35,7 +35,7 @@
     --font-size-h6: 1.875rem;
     --font-size-p: 1.5rem;
 
-    /* Einheitliche Seitenabstände für Mobile */
+/* Einheitliche Seitenabstände für Mobile */
     --mobile-padding: 2rem;
 }
 
@@ -46,7 +46,6 @@ body.dark-mode {
     --color-primary-text: #FFFAEF;
     --color-hintergrund: #2C4859;
 }
-
 
 /* Reset */
 * {
@@ -78,37 +77,16 @@ h1, h2, h3, h4, h5, h6 {
     hyphens: auto;
 }
 
-h1 {
-    font-size: var(--font-size-h1);
-}
-
-h2 {
-    font-size: var(--font-size-h2);
-}
-
-h3 {
-    font-size: var(--font-size-h3);
-}
-
-h4 {
-    font-size: var(--font-size-h4);
-}
-
-h5 {
-    font-size: var(--font-size-h5);
-}
-
-h6 {
-    font-size: var(--font-size-h6);
-}
-
-p {
-    font-family: "Antic Didone", sans-serif;
+h1 {font-size: var(--font-size-h1);}
+h2 {font-size: var(--font-size-h2);}
+h3 {font-size: var(--font-size-h3);}
+h4 {font-size: var(--font-size-h4);}
+h5 {font-size: var(--font-size-h5);}
+h6 {font-size: var(--font-size-h6);}
+p {font-family: "Antic Didone", sans-serif;
     line-height: 1.5;
     font-size: var(--font-size-p);
-    hyphens: auto;
-}
-
+    hyphens: auto;}
 
 /* ==========================================================
    HEADER & NAVIGATION
@@ -417,7 +395,7 @@ header {
 .formular-feld input::placeholder,
 .formular-feld textarea::placeholder {
     color: var(--color-hintergrund);
-    opacity: 50%;
+    opacity: 0.5;
 }
 
 .formular-feld input:focus,
@@ -592,15 +570,10 @@ header {
     padding: 0;
     margin: -1px;
     overflow: hidden;
-    clip: rect(0, 0, 0, 0);
+    clip-path: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
 }
-
-/* ==========================================================
-   RESPONSIVE DESIGN
-   ========================================================== */
-
 
 /* ==========================================================
    RESPONSIVE DESIGN
