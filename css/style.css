@@ -1,23 +1,18 @@
-
 /* ==========================================================
    GRUNDEINSTELLUNGEN
    ========================================================== */
 
 /* Schriftarten */
-
 @font-face {
     font-family: "Anton";
     src: url("../fonts/Anton-Regular.woff2");
 }
-
 @font-face {
     font-family: "Antic Didone";
     src: url("../fonts/AnticDidone-Regular.woff2");
 }
 
-
 /* Variablen */
-
 :root {
     --global-max-width: 87.5rem;
 
@@ -226,7 +221,6 @@ header {
 
 .disziplinen-boexli img {
     width: 100%;
-    max-width: 100%;
     height: auto;
     margin-bottom: 1rem;
 }
@@ -345,22 +339,24 @@ header {
    ========================================================== */
 
 .kontaktbereich {
+    max-width: var(--global-max-width);
     width: 100%;
+    margin: 0 auto;
+    padding: 3.75rem 1.25rem;
+    color: var(--color-primary-text);
 }
 
 .kontaktbereich h1 {
-    text-align: center;
-    color: var(--color-primary-text);
-    margin: 2.5rem;
     padding-bottom: 1rem;
     border-bottom: 1.5px solid var(--color-primary-contrast);
+    text-align: center;
 }
 
 .kontaktformular {
     max-width: 55rem;
     width: 100%;
     margin: 0 auto;
-    padding: 0 1.25rem;
+    padding: 2.5rem 6.25rem;
 }
 
 .formular-grid {
@@ -435,25 +431,26 @@ header {
    ========================================================== */
 
 .impressum {
+    text-align: center;
     max-width: var(--global-max-width);
     width: 100%;
     margin: 0 auto;
-    padding: 3rem;
+    padding: 3.75rem 1.25rem;
+    color: var(--color-primary-text);
 }
 
-.impressum > h1 {
-    text-align: center;
-    color: var(--color-primary-text);
-    margin-bottom: 3rem;
+.impressum h1 {
     padding-bottom: 1rem;
     border-bottom: 1.5px solid var(--color-primary-contrast);
 }
 
 .impressum-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 2rem;
     row-gap: 2rem;
+    padding: 0 6.25rem;
+    color: var(--color-primary-text);
 }
 
 .impressum-bereich h2 {
@@ -580,19 +577,21 @@ header {
    ========================================================== */
 
 
-/* ==========================================================
-   TABLET UND MOBILE – BIS 900px
-   ========================================================== */
+/* TABLET UND MOBILE – BIS 900px */
 
+/* Homepage */
 @media (max-width: 900px) {
-
-    /* Einheitliche seitliche Abstände */
-
     .hauptnav {
         max-width: none;
         padding: 1.25rem var(--mobile-padding);
         position: relative;
         width: 100%;
+    }
+
+    .headerbild {
+        height: auto;
+        aspect-ratio: 1.9 / 1;
+        background-size: 100% 100%;
     }
 
     .intro-wrapper {
@@ -609,52 +608,41 @@ header {
         padding-right: var(--mobile-padding);
     }
 
-    .about-me {
-        padding: 3rem var(--mobile-padding);
-    }
-
-    .vorstellung {
-        flex-direction: column;
-        align-items: center;
-        padding: 2rem var(--mobile-padding);
-        gap: 1.5625rem;
-    }
-
-    .vorstellung img {
-        max-width: 100%;
-    }
-
-    .kontaktbereich {
-        padding: 0 var(--mobile-padding);
-    }
-
-    .kontaktbereich h1 {
-        margin: 2rem 0;
-    }
-
-    .kontaktformular {
-        padding: 0;
-    }
-
-    .impressum {
-        padding: 2.5rem var(--mobile-padding) 3rem;
+    .disziplinen-grid,
+    .funfact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .footer {
         padding: 1.25rem var(--mobile-padding);
     }
 
-
-    /* Homepage: Disziplinen und Facts */
-
-    .disziplinen-grid,
-    .funfact-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+/* Unterseiten allgemein */
+    .about-me,
+    .kontaktbereich,
+    .impressum,
+    .impressum-grid {
+        padding: 0 var(--mobile-padding);
+    }
+    .about-me h1,
+    .kontaktbereich h1,
+    .impressum h1 {
+        margin: 2rem 0;
     }
 
+    /* Über mich */
+    .vorstellung {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 var(--mobile-padding);
+        padding-bottom: 1rem;
+        gap: 1.5625rem;
+    }
+    .vorstellung img {
+        max-width: 100%;
+    }
 
     /* Kontaktformular */
-
     .formular-grid {
         grid-template-columns: 1fr;
         gap: 1.2rem;
@@ -664,9 +652,11 @@ header {
         grid-column: auto;
     }
 
+    .kontaktformular {
+        padding: 0;
+    }
 
     /* Impressum */
-
     .impressum-grid {
         grid-template-columns: 1fr;
         gap: 1.8rem;
@@ -678,13 +668,7 @@ header {
         margin-top: 0;
     }
 
-    .impressum > h1 {
-        margin-bottom: 2rem;
-    }
-
-
-    /* Hamburger-Menü */
-
+/* Hamburger-Menü */
     .hauptnav ul {
         display: none;
         position: absolute;
@@ -730,7 +714,6 @@ header {
 
 }
 
-
 /* ==========================================================
    SMARTPHONES – BIS 600px
    ========================================================== */
@@ -756,7 +739,7 @@ header {
     /* Logo */
 
     .logo {
-        width: 12rem;
+        width: 7rem;
     }
 
 
